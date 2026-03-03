@@ -1,0 +1,14 @@
+# notify.conf - Telegram 通知配置模板
+# 复制此文件为 notify.conf 并填入真实配置
+
+# Telegram Bot Token
+# 获取方式：联系 @BotFather 创建机器人
+BOT_TOKEN="YOUR_BOT_TOKEN_HERE"
+
+# Telegram Chat ID
+# 获取方式：联系 @userinfobot 发送消息获取你的 ID
+CHAT_ID="YOUR_CHAT_ID_HERE"
+
+# 通知启用状态
+# true = 启用通知，false = 禁用通知
+NOTIFY_ENABLED="true"

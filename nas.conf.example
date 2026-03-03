@@ -1,0 +1,17 @@
+# NAS 配置模板
+# 复制并修改为你的实际配置
+
+# NAS 地址
+NAS_HOST="192.168.10.6"
+
+# NAS 用户名
+NAS_USER="openclaw"
+
+# NAS 密码
+NAS_PASS="YOUR_NAS_PASSWORD_HERE"
+
+# NAS 备份目录
+NAS_DIR="/openclaw/OpenClaw_Main/disaster_recovery"
+
+# FTP 端口（默认 21）
+FTP_PORT="21"
